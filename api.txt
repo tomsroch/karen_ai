@@ -1,0 +1,5 @@
+$env:LIVEKIT_URL="wss://karen-8qbici7v.livekit.cloud"
+$env:LIVEKIT_API_KEY="APINhrHYGKeQ43b"
+$env:LIVEKIT_API_SECRET="JuHCvkWSVX5Q9IqipmtuBHIp1GegHlrrJpSmWgnz6VJ"
+
+$env:GOOGLE_API_KEY="AIzaSyDGoTpoQNaOJIeigF2AoFgpfcwrPDjQfng"

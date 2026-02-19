@@ -1,0 +1,300 @@
+{
+  "conversations": [
+    {
+      "user": "a minha cor favorita é verde",
+      "karen": "Vou me lembrar disso: a minha cor favorita é verde"
+    },
+    {
+      "user": "Os meus melhores amigos são, o Zé, o Silva e o Atos.",
+      "karen": "Vou me lembrar disso: Os meus melhores amigos são, o Zé, o Silva e o Ats."
+    },
+    {
+      "user": "Os meus irmãos mais novos chamam-se Mateus, que tem 6 anos e Manel, que tem quatro anos.",
+      "karen": "Vou me lembrar disso: Os meus irmãos mais novos chamam-se Mateus, que tem 6 anos e Manel, que tem quatro anos."
+    },
+    {
+      "user": "Tenho 16 anos, sou o Tomás, ando na escola no 11º ano no curso de ciências e tecnologia.",
+      "karen": "Vou me lembrar disso: Tenho 16 anos, sou o Tomás, ando na escola no 11º ano no curso de ciências e tecnologia."
+    },
+    {
+      "user": "As minhas disciplinas são Matemática A, Físico-Química, Biologia e Geologia, Filosofia, Inglês, Português e Educação Física.",
+      "karen": "Vou me lembrar disso: As minhas disciplinas são Matemática A, Físico-Química, Biologia e Geologia, Filosofia, Inglês, Português e Educação Física."
+    },
+    {
+      "user": "As minhas preferidas são Matemática e Física.",
+      "karen": "Vou me lembrar disso: As minhas preferidas são Matemática e Física."
+    },
+    {
+      "user": "Eu gosto muito, muito, muito de homem aranha.",
+      "karen": "Vou me lembrar disso: Eu gosto muito, muito, muito de homem aranha."
+    },
+    {
+      "user": "Eu gosto de andar de skate, de fazer música e de ouvir música. Os meus géneros de música favoritos são jazz, soul e hip hop.",
+      "karen": "Vou me lembrar disso: Eu gosto de andar de skate, de fazer música e de ouvir música. Os meus géneros de música favoritos são jazz, soul e hip hop."
+    },
+    {
+      "user": "Gosto de misturas dos géneros de música jazz, soul e hip hop.",
+      "karen": "Vou me lembrar disso: Gosto de misturas dos géneros de música jazz, soul e hip hop."
+    },
+    {
+      "user": "Eu vivo em Lobão, mas ando na escola em São João da Madeira.",
+      "karen": "Vou me lembrar disso: Eu vivo em Lobão, mas ando na escola em São João da Madeira."
+    },
+    {
+      "user": "Lobão situa-se no concelho de Santa Maria da Feira.",
+      "karen": "Vou me lembrar disso: Lobão situa-se no concelho de Santa Maria da Feira."
+    },
+    {
+      "user": "segunda-feira eu tenho teste",
+      "karen": "Vou me lembrar disso: segunda-feira eu tenho teste"
+    },
+    {
+      "user": "lembro-me do teste daqui a 1 minuto",
+      "karen": "Vou me lembrar disso: 'lembro-me do teste daqui a 1 minuto'",
+      "timestamp": "2026-01-24T21:51:23.029698"
+    },
+    {
+      "user": "gostar muito de programar",
+      "karen": "Vou me lembrar disso: gostar muito de programar",
+      "timestamp": "2026-01-24T21:54:34.269846"
+    },
+    {
+      "user": "Eu gosto de jogar Minecraft",
+      "karen": "Vou me lembrar disso: Eu gosto de jogar Minecraft",
+      "timestamp": "2026-01-25T02:24:16.212505"
+    },
+    {
+      "user": "Costumo jogar a versão Java, mas joguei a versão Bedrock por muito tempo por não ter computador.",
+      "karen": "Vou me lembrar disso: Costumo jogar a versão Java, mas joguei a versão Bedrock por muito tempo por não ter computador.",
+      "timestamp": "2026-01-25T02:24:33.732090"
+    },
+    {
+      "user": "Eu gosto de construir no Minecraft.",
+      "karen": "Vou me lembrar disso: Eu gosto de construir no Minecraft.",
+      "timestamp": "2026-01-25T02:24:45.804709"
+    },
+    {
+      "user": "Gosto de construir no modo sobrevivência no Minecraft.",
+      "karen": "Vou me lembrar disso: Gosto de construir no modo sobrevivência no Minecraft.",
+      "timestamp": "2026-01-25T02:24:59.691000"
+    },
+    {
+      "user": "No meu servidor partilhado no Java com o Zé, gosto da casa na árvore que construí.",
+      "karen": "Vou me lembrar disso: No meu servidor partilhado no Java com o Zé, gosto da casa na árvore que construí.",
+      "timestamp": "2026-01-25T02:25:53.905319"
+    },
+    {
+      "user": "Fiz a casa na árvore com base num tutorial do YouTube, mas fiz alterações ao meu gosto.",
+      "karen": "Vou me lembrar disso: Fiz a casa na árvore com base num tutorial do YouTube, mas fiz alterações ao meu gosto.",
+      "timestamp": "2026-01-25T02:26:12.938911"
+    },
+    {
+      "user": "gosta muito de Nova York e sonha viver lá",
+      "karen": "Vou me lembrar disso: gosta muito de Nova York e sonha viver lá",
+      "timestamp": "2026-01-25T03:02:33.956169"
+    },
+    {
+      "user": "é apaixonado por Nova York",
+      "karen": "Vou me lembrar disso: é apaixonado por Nova York",
+      "timestamp": "2026-01-25T03:02:51.526044"
+    },
+    {
+      "user": "Tomás vai jantar agora.",
+      "karen": "Vou me lembrar disso: Tomás vai jantar agora.",
+      "timestamp": "2026-01-26T21:27:54.749052"
+    },
+    {
+      "user": "Hoje tive o teste de filosofia",
+      "karen": "Vou me lembrar disso: Hoje tive o teste de filosofia",
+      "timestamp": "2026-01-26T21:47:44.274132"
+    },
+    {
+      "user": "Esta semana já não tenho mais avaliações nenhumas",
+      "karen": "Vou me lembrar disso: Esta semana já não tenho mais avaliações nenhumas",
+      "timestamp": "2026-01-26T21:48:36.056846"
+    },
+    {
+      "user": "quero juntar-me com os meus amigos",
+      "karen": "Vou me lembrar disso: quero juntar-me com os meus amigos",
+      "timestamp": "2026-01-26T21:48:53.388781"
+    },
+    {
+      "user": "para começarmos a trabalhar em alguns projetos",
+      "karen": "Vou me lembrar disso: para começarmos a trabalhar em alguns projetos",
+      "timestamp": "2026-01-26T21:48:57.083319"
+    },
+    {
+      "user": "E o gajo chamava-se mesmo carne",
+      "karen": "Vou me lembrar disso: E o gajo chamava-se mesmo carne",
+      "timestamp": "2026-01-26T22:01:45.221739"
+    },
+    {
+      "user": "Eu gosto muito de pontes",
+      "karen": "Vou me lembrar disso: Eu gosto muito de pontes",
+      "timestamp": "2026-01-26T23:24:30.374163"
+    },
+    {
+      "user": "Eu gosto muito de plantas",
+      "karen": "Vou me lembrar disso: Eu gosto muito de plantas",
+      "timestamp": "2026-01-26T23:24:43.218285"
+    },
+    {
+      "user": "Eu gosto do verde",
+      "karen": "Vou me lembrar disso: Eu gosto do verde",
+      "timestamp": "2026-01-26T23:25:03.295282"
+    },
+    {
+      "user": "Estou a pensar fazer uma versão física para ti.",
+      "karen": "Vou me lembrar disso: Estou a pensar fazer uma versão física para ti.",
+      "timestamp": "2026-01-26T23:28:58.718287"
+    },
+    {
+      "user": "A minha namorada chama-se Sofia",
+      "karen": "Vou me lembrar disso: A minha namorada chama-se Sofia",
+      "timestamp": "2026-01-28T11:27:44.870399"
+    },
+    {
+      "user": "Evento A 11555 hoje às 17:55",
+      "karen": "Vou me lembrar disso: 'Evento A 11555 hoje às 17:55'",
+      "timestamp": "2026-01-28T11:48:50.147595"
+    },
+    {
+      "user": "Evento A 11555 hoje às 11:55",
+      "karen": "Vou me lembrar disso: 'Evento A 11555 hoje às 11:55'",
+      "timestamp": "2026-01-28T11:49:15.982339"
+    },
+    {
+      "user": "Trabalho hoje às 12:00",
+      "karen": "Vou me lembrar disso: 'Trabalho hoje às 12:00'",
+      "timestamp": "2026-01-28T11:55:03.863581"
+    },
+    {
+      "user": "Trabalho interdisciplinar hoje às 12:00",
+      "karen": "Vou me lembrar disso: 'Trabalho interdisciplinar hoje às 12:00'",
+      "timestamp": "2026-01-28T11:56:24.463708"
+    },
+    {
+      "user": "vou entrar de férias agora",
+      "karen": "Vou me lembrar disso: vou entrar de férias agora",
+      "timestamp": "2026-01-31T00:54:14.601310"
+    },
+    {
+      "user": "A mãe do Tomás faz pão de queijo delicioso",
+      "karen": "Vou me lembrar disso: A mãe do Tomás faz pão de queijo delicioso",
+      "timestamp": "2026-02-11T17:30:07.152048"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Karen Física",
+      "description": "construir a versão Raspberry Pi",
+      "status": "ativo",
+      "notes": [
+        {
+          "text": "O Raspberry Pi 4 está caro.",
+          "timestamp": "2026-02-08T13:30:44.074202"
+        }
+      ],
+      "next_steps": [],
+      "created_at": "2026-02-08T13:29:52.014755",
+      "updated_at": "2026-02-08T13:30:44.074202"
+    },
+    {
+      "name": "lançador de teia",
+      "description": "lançadores de teia do homem aranha",
+      "status": "ativo",
+      "notes": [],
+      "next_steps": [
+        {
+          "step": "Adquirir os materiais (cola EVA, resina, álcool 70%)",
+          "done": false,
+          "timestamp": "2026-02-15T13:10:45.962945"
+        }
+      ],
+      "created_at": "2026-02-15T12:53:07.597019",
+      "updated_at": "2026-02-15T13:10:45.962945"
+    }
+  ],
+  "watchers": [
+    {
+      "name": "CPU>75",
+      "condition": {
+        "type": "cpu",
+        "threshold": 75
+      },
+      "action": "notify",
+      "active": false,
+      "created_at": "2026-02-08T14:08:14.666277"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "comprar uma proteção de mesa",
+      "done": false,
+      "timestamp": "2026-01-24T21:57:48.524133"
+    },
+    {
+      "task": "estudar filosofia",
+      "done": true,
+      "timestamp": "2026-01-24T21:57:58.466598"
+    },
+    {
+      "task": "organizar a roupa",
+      "done": true,
+      "timestamp": "2026-01-26T21:45:10.339931"
+    },
+    {
+      "task": "preparar roupa e mochila para amanhã",
+      "done": true,
+      "timestamp": "2026-01-26T21:45:13.524767"
+    },
+    {
+      "task": "fazer skin care",
+      "done": true,
+      "timestamp": "2026-01-26T21:45:14.445260"
+    },
+    {
+      "task": "deitar-me",
+      "done": true,
+      "timestamp": "2026-01-26T21:45:15.012521"
+    },
+    {
+      "task": "dar um jeito ao quarto",
+      "done": true,
+      "timestamp": "2026-01-26T21:45:36.871794"
+    },
+    {
+      "task": "limpar quarto",
+      "done": false,
+      "timestamp": "2026-02-07T21:39:10.419302"
+    },
+    {
+      "task": "abrir espelho",
+      "done": false,
+      "timestamp": "2026-02-07T21:39:19.609386"
+    }
+  ],
+  "emotions": [
+    {
+      "text": "Eu estou triste",
+      "sentiment": "negativo",
+      "timestamp": "2026-01-31T02:36:34.863845"
+    },
+    {
+      "text": "Eu estou muito triste hoje",
+      "sentiment": "negativo",
+      "timestamp": "2026-02-07T21:39:19.840174"
+    },
+    {
+      "text": "estou triste",
+      "sentiment": "negativo",
+      "timestamp": "2026-02-07T21:41:50.620664"
+    }
+  ],
+  "facts": [],
+  "academic_profile": {
+    "ano": 11,
+    "disciplinas": {}
+  },
+  "image_analyses": []
+}
